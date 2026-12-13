@@ -217,7 +217,14 @@ config
 
 # 🎥 시연 영상
 
-(영상 링크)
+
+## 🎥 시연 영상
+
+[![EarStock V2 시연 영상](https://img.youtube.com/vi/K7ZIIx2XUZI/hqdefault.jpg)](https://www.youtube.com/watch?v=K7ZIIx2XUZI)
+
+Flutter 앱과 Spring Boot 서버를 연동한 EarStock V2의 주요 기능 시연 영상입니다.
+
+[▶ YouTube에서 시연 영상 보기](https://www.youtube.com/watch?v=K7ZIIx2XUZI)
 
 ---
 
