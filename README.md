@@ -112,9 +112,12 @@ Spring Security + JWT Filter를 통해 인증이 처리됩니다.
 
 ---
 
-# 📡 API
+## 📡 API
 
-(여기에 API 표 삽입)
+Spring Boot 기반 REST API를 통해 사용자 인증, 종목 검색,
+감시 종목 관리 및 알림 기능을 제공합니다.
+
+상세 API 명세는 추후 업데이트할 예정입니다.
 
 ---
 
